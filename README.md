@@ -13,11 +13,11 @@ with Matplotlib plots and an animation that make the error behaviour easy to exp
 
 ## Team Members
 
-1. Mahmoud Atef
+1. Magdy Hamada Mohamed Hegazy
 2. Ali Ali Ali El-Gunaidy
 3. Abdelrahman Mohamed Mourad
 4. Abdelaziz Mostafa Farag
-5. Magdy Hamada Mohamed
+5. Mahmoud Atef
 6. Fathy Essam Zein
 7. Abdelhamid Gamal Abdelhamid
 8. Omar Wael
